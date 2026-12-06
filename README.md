@@ -60,5 +60,12 @@ Katkılarınız bizim için değerlidir! Lütfen bir Pull Request göndermeden �
 © 2022 Mavi Alp Bil. Ltd. Tüm hakları saklıdır.
 
 <p align="center">
-  <sub>Design by <strong>Arat Dynamics</strong></sub>
+  <a href="https://www.teknofest.org/">
+    <img src="https://img.shields.io/badge/TEKNOFEST-Projesi-0B3D91?style=for-the-badge" alt="TEKNOFEST Projesi" />
+  </a>
+</p>
+
+<p align="center">
+  <strong>TEKNOFEST Projesi</strong><br/>
+  <sub>Design by <strong>Arat Dynamics</strong> · Bahattin Yunus ÇETİN</sub>
 </p>
