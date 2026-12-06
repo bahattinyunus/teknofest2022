@@ -58,3 +58,7 @@ Katkılarınız bizim için değerlidir! Lütfen bir Pull Request göndermeden �
 
 ---
 © 2022 Mavi Alp Bil. Ltd. Tüm hakları saklıdır.
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
