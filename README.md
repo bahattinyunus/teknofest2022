@@ -1,3 +1,7 @@
+<!-- TEKNOFEST-REPOSITORY-NAME:START -->
+> **Canonical repository:** `teknofest-tarim-robotu-akita`
+<!-- TEKNOFEST-REPOSITORY-NAME:END -->
+
 <p align="center">
   <a href="https://www.teknofest.org/">
     <img src="https://img.shields.io/badge/TEKNOFEST_PROJECT-ARAT_DYNAMICS-0B3D91?style=for-the-badge" alt="TEKNOFEST Project by Arat Dynamics" />
@@ -46,11 +50,11 @@ Projemiz, sürdürülebilir tarım teknikleri ve yapay zeka teknolojilerini bir 
 ## 🚀 Kurulum (Installation)
 1. Repoyu klonlayın:
    ```bash
-   git clone https://github.com/bahattinyunus/teknofest2022.git
+   git clone https://github.com/bahattinyunus/teknofest-tarim-robotu-akita.git
    ```
 2. Klasöre gidin:
    ```bash
-   cd teknofest2022
+   cd teknofest-tarim-robotu-akita
    ```
 3. `index.html` dosyasını tarayıcınızda açın.
 
