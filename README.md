@@ -1,5 +1,5 @@
 <!-- TEKNOFEST-REPOSITORY-NAME:START -->
-> **Canonical repository:** `teknofest-tarim-robotu-akita`
+> **Canonical repository:** `teknofest-tarim-robotu-kirlangic`
 <!-- TEKNOFEST-REPOSITORY-NAME:END -->
 
 <p align="center">
@@ -8,10 +8,10 @@
   </a>
 </p>
 
-# AKITA - Autonomous Weed Removal Robot
+# KIRLANGIÇ - Autonomous Weed Removal Robot
 
 <div align="center">
-  <img src="images/banner.png" alt="AKITA Project Banner" width="100%" />
+  <img src="images/banner.png" alt="KIRLANGIÇ Project Banner" width="100%" />
   <br />
   <br />
   
@@ -23,7 +23,7 @@
 </div>
 
 ## 📖 Hakkında (About)
-**AKITA**, tarım arazilerindeki istenmeyen yaban otlarını tespit edip temizleyerek tarımsal verimliliği artırmayı hedefleyen otonom bir araç projesidir. **Mavi Alp Bilgi Teknolojileri** takımı tarafından **Teknofest 2022** kapsamında geliştirilmiştir.
+**KIRLANGIÇ**, tarım arazilerindeki istenmeyen yaban otlarını tespit edip temizleyerek tarımsal verimliliği artırmayı hedefleyen otonom bir araç projesidir. **Mavi Alp Bilgi Teknolojileri** takımı tarafından **Teknofest 2022** kapsamında geliştirilmiştir.
 
 Projemiz, sürdürülebilir tarım teknikleri ve yapay zeka teknolojilerini bir araya getirerek çiftçilere çevre dostu bir çözüm sunmaktadır.
 
@@ -50,11 +50,11 @@ Projemiz, sürdürülebilir tarım teknikleri ve yapay zeka teknolojilerini bir 
 ## 🚀 Kurulum (Installation)
 1. Repoyu klonlayın:
    ```bash
-   git clone https://github.com/bahattinyunus/teknofest-tarim-robotu-akita.git
+   git clone https://github.com/bahattinyunus/teknofest-tarim-robotu-kirlangic.git
    ```
 2. Klasöre gidin:
    ```bash
-   cd teknofest-tarim-robotu-akita
+   cd teknofest-tarim-robotu-kirlangic
    ```
 3. `index.html` dosyasını tarayıcınızda açın.
 
